@@ -1,0 +1,7 @@
+ONLINE SHOPPING APPLICATION
+Feature: User Login
+
+Current requirement:
+- Users should be able to sign in using their registered email address.
+- The application should validate the user's credentials.
+- Invalid credentials should display an error message.
